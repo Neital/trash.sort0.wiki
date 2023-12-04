@@ -7,6 +7,6 @@ Meie oleme trash.sort() ning meie eesmärgiks on jagada teavet prügi sorteerimi
 
 ## Rühma liikmed 
 
-* Natalja Frantikova - team lead, backend
-*  Smaragda Luchia Sarana - lead designer, frontend
-* Koit Soodla - frontend, teamwork manager
+* Natalja Frantikova - tiimijuht, kvaliteedikontroll, interaktiivsed elemendid
+*  Smaragda Luchia Sarana - peadisainer, frontend
+* Koit Soodla - frontend, tiimitöökorraldaja
